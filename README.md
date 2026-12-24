@@ -1,16 +1,43 @@
-## Hi there 👋
+# 業務効率化ツールを開発しています
 
-<!--
-**gongqixiafei-coder/gongqixiafei-coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+PythonやWeb技術、Power Platformを使って、日常業務や学習の手間を減らす小さなツールを開発しています。
+「まず試作して実際に使い、使いながら改善する」進め方を重視しています。
 
-Here are some ideas to get you started:
+## 制作物
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### PDF便利ツール
+ブラウザ内で完結するPDF処理ツールです。ファイルはサーバーへ送信されません。
+
+- 複数PDFを横断して文字検索し、一致したページを一覧・拡大表示
+- 一致ページだけを1つのPDFにまとめて保存
+- ページ指定保存、PDF結合
+- PDF圧縮（文字を残す方式／画像化方式を選択可能）
+- 写真の圧縮・PDF化
+
+公開ページ: https://pdf-tool-hanma.pages.dev/
+
+### Natsu Mapping
+地図上に地点・写真・タグを登録できるWebアプリです。
+
+- Flask + Leaflet、スマートフォン対応
+- 地点詳細を下から出るシートで表示し、写真・メニュー写真を分類
+- ログイン不要の閲覧専用ページと、編集用ページを分離
+- 写真は送信前にブラウザ側でJPEG変換し、サーバーの負荷を軽減
+
+### BookNote
+読書・論文・PDF・OCR資料を一元管理する個人向けノートアプリです。
+
+- Pythonデスクトップアプリ + スマートフォン用PWA
+- 既存ノートの閲覧・追記修正、添付PDF表示に対応
+- v1.0完成後、保守期間として運用中
+
+### その他の自動化
+- Power Automate Desktopで、PDFの1ページ目の文字（OCR含む）から科目を判定し、フォルダ分けと連番リネームを自動化
+- 講義資料のテキスト整形ツール（ページ番号除去、改行・記号の整形）
+
+## 使用技術
+Python / Flask / JavaScript / HTML・CSS / Leaflet / SQLite / Power Apps / Power Automate / GitHub / Cloudflare Pages / Render
+
+## 開発の進め方
+AIコーディング支援を活用し、設計・実装・レビュー・実機確認を分けて進めています。
+作って終わりにせず、実際に使って出た問題を直しながら完成度を上げる形を取っています。
